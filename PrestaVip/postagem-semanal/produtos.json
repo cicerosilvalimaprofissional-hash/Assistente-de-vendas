@@ -11,6 +11,28 @@
     "ativo": true
   },
   {
+    "id": "pequenos-momentos",
+    "nome": "Pequenos Momentos — Kit Completo: Álbum com as Histórias e a Voz dos Avós",
+    "preco": "37,00",
+    "url": "/#p-pequenos-momentos",
+    "descricao": "Em uma tarde, transforme as histórias dos seus avós num álbum com fotos, lembranças e a voz deles. O guia mostra o que perguntar, como gravar com o celular e como colocar cada áudio num QR code: quem abre o álbum aponta a câmera e ouve a história contada por eles.",
+    "selo": "🎁 Presente que emociona",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-pequenos-momentos.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "pequenos-momentos-essencial",
+    "nome": "Pequenos Momentos — Essencial: Guia e 100 Perguntas para os Avós",
+    "preco": "19,00",
+    "url": "/#p-pequenos-momentos-essencial",
+    "descricao": "O guia e as 100 perguntas para ouvir e guardar as histórias dos seus avós. Mostra como preparar a conversa, deixar os avós à vontade, gravar a voz com o celular e transformar cada áudio num QR code.",
+    "selo": "Novo",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-pequenos-momentos-essencial.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
     "id": "prestavip-marketing",
     "nome": "PrestaVip Marketing — Painel de Marketing com IA",
     "preco": "47,00",
