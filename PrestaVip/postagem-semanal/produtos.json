@@ -1,12 +1,133 @@
 [
   {
-    "id": "wifi-amigo",
-    "nome": "Wi-Fi Amigo — Ache, Conecte e Proteja o seu Wi-Fi",
-    "preco": "20,00",
-    "url": "/#p-wifi-amigo",
-    "descricao": "App para Android que mostra todas as redes Wi-Fi perto de você com a força do sinal, conecta com um toque nas redes abertas ou nas que você já tem a senha, guarda as senhas da casa, do trabalho e da família, e ainda mostra quem está usando o seu Wi-Fi.",
-    "selo": "📶 Novo app",
-    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-wifi-amigo.jpg",
+    "id": "combo-festa-da-firma",
+    "nome": "Combo Festa da Firma — Convite Online + Kit Confraternização",
+    "preco": "59,90",
+    "url": "/#p-combo-festa-da-firma",
+    "descricao": "Tudo para organizar a confraternização da empresa: o convite online Festa Confirmada, em que cada colaborador confirma presença pelo celular, escolhe a van e vota nos destaques do ano, e o Kit Confraternização da Firma, com app da vaquinha, Bingo da Firma, sorteio de brindes e PDF de 36 páginas para imprimir.",
+    "selo": "🎁 Combo -25%",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-festa-confirmada.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "combo-natal-do-empreendedor",
+    "nome": "Combo Natal do Empreendedor — Natal Lucrativo + Kit Boas Festas + IA no Balcão",
+    "preco": "49,90",
+    "url": "/#p-combo-natal-do-empreendedor",
+    "descricao": "Para quem vende no fim de ano: a planilha do Natal Lucrativo dá o preço de cada produto, controla as encomendas e diz quanto produzir por dia; o Kit Boas Festas traz 30 artes de Natal com a sua logo e 40 mensagens prontas; e o IA no Balcão tem 89 prompts para vender mais com ChatGPT, Claude ou Gemini.",
+    "selo": "🎁 Combo -40%",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-natal-lucrativo.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "combo-natal-em-familia",
+    "nome": "Combo Natal em Família — Ceia Fácil + Brincadeiras + Cartões no Zap",
+    "preco": "39,90",
+    "url": "/#p-combo-natal-em-familia",
+    "descricao": "O Natal da família resolvido: o Ceia Fácil sorteia o amigo secreto sem papel e calcula quanto comprar para a ceia; o Natal em Família traz 22 páginas de brincadeiras para imprimir; e o Cartões de Natal no Zap cria cartões com nome e foto para mandar no WhatsApp.",
+    "selo": "🎁 Combo -33%",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-ceia-facil.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "combo-comeca-2027",
+    "nome": "Combo Começa 2027 — Planner + 10 Macetes + Bolso em Dia",
+    "preco": "34,90",
+    "url": "/#p-combo-comeca-2027",
+    "descricao": "Para começar 2027 com as contas e as metas em ordem: o Planner 2027 organiza metas, dinheiro e hábitos; o guia 10 Macetes mostra como sobrar dinheiro e sair das dívidas; e o Bolso em Dia mostra para onde vai o seu dinheiro e monta o plano para quitar as dívidas.",
+    "selo": "🎁 Combo -36%",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-planner-2027.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "festa-confirmada",
+    "nome": "Festa Confirmada — Convite Online da Confraternização com Painel do Organizador",
+    "preco": "49,90",
+    "url": "/#p-festa-confirmada",
+    "descricao": "O convite online da festa da sua empresa. Você manda um link no grupo e cada colaborador confirma presença pelo celular, escolhe a van, informa restrições alimentares, vota nos destaques do ano e deixa um recado no mural. Você acompanha tudo num painel com senha: quem vai, quantos lugares na van, planilha para o buffet e o resultado da votação. Pronto em 1 minuto, sem mensalidade.",
+    "selo": "🆕 Novo",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-festa-confirmada.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "kit-confraternizacao",
+    "nome": "Kit Confraternização da Firma — App + PDF de 36 páginas",
+    "preco": "29,90",
+    "url": "/#p-kit-confraternizacao",
+    "descricao": "Tudo para a festa de fim de ano da equipe: app com cálculo da vaquinha, convite, Bingo da Firma e sorteio de brindes, mais um PDF de 36 páginas para imprimir com checklist, 15 dinâmicas, quiz, mímica, amigo secreto completo, plaquinhas para fotos, bandeirola, toppers e certificados.",
+    "selo": "Fim de ano",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-kit-confraternizacao-v2.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "natal-lucrativo",
+    "nome": "Natal Lucrativo — Planilha de Encomendas + Guia de Vendas",
+    "preco": "37,00",
+    "url": "/#p-natal-lucrativo",
+    "descricao": "Para quem vende doces e comida no fim de ano: cardápio com preço sugerido, controle de encomendas com sinal e saldo, quanto produzir em cada dia de 15 a 31/12 e painel de lucro. Acompanha guia de 9 páginas com calendário de vendas, 20 ideias de cardápio e mensagens prontas.",
+    "selo": "Natal",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-natal-lucrativo.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "kit-boas-festas",
+    "nome": "Kit Boas Festas para Negócios — 30 Artes, 40 Mensagens e Calendário",
+    "preco": "27,00",
+    "url": "/#p-kit-boas-festas",
+    "descricao": "Kit para pequenos negócios: 30 artes de Natal e Ano Novo com a sua logo, 40 mensagens prontas de WhatsApp, calendário de postagens de dezembro e cartão de agradecimento para imprimir.",
+    "selo": "Fim de ano",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-kit-boas-festas.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "ia-no-balcao",
+    "nome": "IA no Balcão — 89 Prompts + 20 Mensagens de WhatsApp",
+    "preco": "19,90",
+    "url": "/#p-ia-no-balcao",
+    "descricao": "Use ChatGPT, Claude ou Gemini para vender mais no seu pequeno negócio. 89 prompts prontos para vendas, redes sociais, atendimento e gestão, separados por segmento, mais 20 mensagens prontas para o WhatsApp Business.",
+    "selo": "Novo",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-ia-no-balcao.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "ceia-facil",
+    "nome": "Ceia Fácil — Amigo Secreto, Calculadora da Ceia e Vaquinha",
+    "preco": "24,90",
+    "url": "/#p-ceia-facil",
+    "descricao": "App para as festas de fim de ano: sorteio do amigo secreto sem papel (cada um vê quem tirou passando o celular), calculadora de quanto comprar de comida e bebida para a ceia e vaquinha que mostra quem paga quem.",
+    "selo": "Natal",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-ceia-facil.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "natal-em-familia",
+    "nome": "Natal em Família — Kit de Brincadeiras para Imprimir",
+    "preco": "19,90",
+    "url": "/#p-natal-em-familia",
+    "descricao": "22 páginas para imprimir e animar a ceia e o Réveillon: bingo de Natal, quiz, mímica, \"Você prefere?\", caça-palavras, jeitos novos de brincar de amigo secreto, etiquetas de presente, cartões de lugar e retrospectiva do ano.",
+    "selo": "Natal",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-natal-em-familia.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "cartoes-natal-zap",
+    "nome": "Cartões de Natal no Zap — Cartões com Nome, Foto e Mensagem para WhatsApp",
+    "preco": "14,90",
+    "url": "/#p-cartoes-natal-zap",
+    "descricao": "App para criar cartões de Natal e Ano Novo em 1 minuto: escolha o modelo, coloque o nome, a foto e a mensagem e envie direto no WhatsApp ou no Status. Também cria um cartão com o nome de cada pessoa da sua lista, para família, amigos e clientes.",
+    "selo": "Natal",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-cartoes-natal-zap.jpg",
     "link_pagamento": "",
     "ativo": true
   },
@@ -29,6 +150,83 @@
     "descricao": "O guia e as 100 perguntas para ouvir e guardar as histórias dos seus avós. Mostra como preparar a conversa, deixar os avós à vontade, gravar a voz com o celular e transformar cada áudio num QR code.",
     "selo": "Novo",
     "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-pequenos-momentos-essencial.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "10-macetes-bolso",
+    "nome": "10 Macetes para Ganhar e Economizar Dinheiro em 2027",
+    "preco": "9,90",
+    "url": "/#p-10-macetes-bolso",
+    "descricao": "Presentão de fim de ano: guia em PDF, direto ao ponto, com 10 macetes práticos para sobrar dinheiro todo mês, sair das dívidas, limpar o nome, fazer renda extra e começar a guardar. Sem promessa milagrosa: só o que funciona de verdade.",
+    "selo": "Presentão",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-10-macetes-bolso.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "planner-2027",
+    "nome": "Planner 2027 — Metas, Dinheiro e Hábitos",
+    "preco": "24,90",
+    "url": "/#p-planner-2027",
+    "descricao": "App para começar 2027 organizado: metas com passos e barra de progresso, controle de quanto entra e sai em cada mês, reserva de emergência, hábitos do mês e revisão mensal. Funciona sem internet e salva sozinho no aparelho.",
+    "selo": "Ano Novo",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-planner-2027.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "kit-mei-2027",
+    "nome": "Kit MEI 2027 — Planilha + Guia das Novas Regras",
+    "preco": "27,00",
+    "url": "/#p-kit-mei-2027",
+    "descricao": "O teto do MEI mudou: em 2027 o limite passa para R$ 110 mil por ano (LC 238/2026). Planilha automática com painel de faturamento, lucro, % do limite e projeção anual, mais um guia de 13 páginas sobre as mudanças de 2027.",
+    "selo": "Novo",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-kit-mei-2027.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "escala-5x2",
+    "nome": "Escala 5x2 Automática — Folgas da Equipe sem Faltar Gente",
+    "preco": "29,90",
+    "url": "/#p-escala-5x2",
+    "descricao": "App que monta sozinho a escala 5x2 do mês: 2 folgas por semana para cada funcionário, rotativas ou fixas, sem deixar nenhum dia abaixo do mínimo de pessoas. Considera férias, atestados e feriados, confere as regras e manda a escala de cada pessoa pelo WhatsApp. Funciona sem internet e sem mensalidade.",
+    "selo": "Novo",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-escala-5x2.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "foto-vira-anuncio",
+    "nome": "Foto Vira Anúncio — A foto do seu produto vira anúncio",
+    "preco": "29,90",
+    "url": "/#p-foto-vira-anuncio",
+    "descricao": "Transforme a foto do seu produto em um anúncio pronto para WhatsApp e Instagram, em 1 minuto. Envie a foto, escreva nome, benefício e preços — o desconto é calculado sozinho. Escolha entre 6 modelos e 3 tamanhos, baixe o anúncio em PNG de alta resolução, com legenda pronta e link do WhatsApp com a mensagem de pedido.",
+    "selo": "🚀 Lançamento",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-foto-vira-anuncio.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "bolso-em-dia",
+    "nome": "Bolso em Dia — Controle de Gastos e Plano para Sair das Dívidas",
+    "preco": "19,90",
+    "url": "/#p-bolso-em-dia",
+    "descricao": "App para o celular que mostra para onde vai o seu dinheiro, lembra das contas fixas e monta o seu plano para sair das dívidas, com a data em que você fica livre.",
+    "selo": "💰 Novo app",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-bolso-em-dia.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
+    "id": "wifi-amigo",
+    "nome": "Wi-Fi Amigo — Ache, Conecte e Proteja o seu Wi-Fi",
+    "preco": "20,00",
+    "url": "/#p-wifi-amigo",
+    "descricao": "App para Android que mostra todas as redes Wi-Fi perto de você com a força do sinal, conecta com um toque nas redes abertas ou nas que você já tem a senha, guarda as senhas da casa, do trabalho e da família, e ainda mostra quem está usando o seu Wi-Fi.",
+    "selo": "📶 Novo app",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-wifi-amigo.jpg",
     "link_pagamento": "",
     "ativo": true
   },
@@ -77,6 +275,17 @@
     "ativo": true
   },
   {
+    "id": "agenda-de-clientes",
+    "nome": "Agenda de Clientes — Horários, Lembrete no WhatsApp e Caixa do Dia",
+    "preco": "29,90",
+    "url": "/#p-agenda-de-clientes",
+    "descricao": "App de agenda para salão, barbearia, manicure e estética: horários de até 10 profissionais lado a lado, serviços com duração e preço, confirmação e lembrete prontos no WhatsApp, controle de faltas, histórico de cada cliente e o caixa do dia com comissão. Funciona sem internet e sem mensalidade.",
+    "selo": "Novo",
+    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-agenda-de-clientes.jpg",
+    "link_pagamento": "",
+    "ativo": true
+  },
+  {
     "id": "robo-whatsapp-ia",
     "nome": "Robô WhatsApp IA + Manual",
     "preco": "50,00",
@@ -110,17 +319,6 @@
     "ativo": true
   },
   {
-    "id": "kit-mei-2027",
-    "nome": "Kit MEI 2027 — Planilha + Guia das Novas Regras",
-    "preco": "27,00",
-    "url": "/#p-kit-mei-2027",
-    "descricao": "O teto do MEI mudou: em 2027 o limite passa para R$ 110 mil por ano (LC 238/2026). Planilha automática com painel de faturamento, lucro, % do limite e projeção anual, mais um guia de 13 páginas sobre as mudanças de 2027.",
-    "selo": "Novo",
-    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-kit-mei-2027.jpg",
-    "link_pagamento": "",
-    "ativo": true
-  },
-  {
     "id": "preco-certo-delivery",
     "nome": "Preço Certo Delivery — Calculadora de Preço por Aplicativo",
     "preco": "37,00",
@@ -128,72 +326,6 @@
     "descricao": "Descubra o preço certo de cada prato no balcão, no iFood, no Keeta e no 99Food, e veja quanto sobra de verdade em cada pedido. Funciona offline no computador e no celular, sem mensalidade.",
     "selo": "Novo",
     "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-preco-certo-delivery.jpg",
-    "link_pagamento": "",
-    "ativo": true
-  },
-  {
-    "id": "ia-no-balcao",
-    "nome": "IA no Balcão — 89 Prompts + 20 Mensagens de WhatsApp",
-    "preco": "19,90",
-    "url": "/#p-ia-no-balcao",
-    "descricao": "Use ChatGPT, Claude ou Gemini para vender mais no seu pequeno negócio. 89 prompts prontos para vendas, redes sociais, atendimento e gestão, separados por segmento, mais 20 mensagens prontas para o WhatsApp Business.",
-    "selo": "Novo",
-    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-ia-no-balcao.jpg",
-    "link_pagamento": "",
-    "ativo": true
-  },
-  {
-    "id": "natal-lucrativo",
-    "nome": "Natal Lucrativo — Planilha de Encomendas + Guia de Vendas",
-    "preco": "37,00",
-    "url": "/#p-natal-lucrativo",
-    "descricao": "Para quem vende doces e comida no fim de ano: cardápio com preço sugerido, controle de encomendas com sinal e saldo, quanto produzir em cada dia de 15 a 31/12 e painel de lucro. Acompanha guia de 9 páginas com calendário de vendas, 20 ideias de cardápio e mensagens prontas.",
-    "selo": "Natal",
-    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-natal-lucrativo.jpg",
-    "link_pagamento": "",
-    "ativo": true
-  },
-  {
-    "id": "ceia-facil",
-    "nome": "Ceia Fácil — Amigo Secreto, Calculadora da Ceia e Vaquinha",
-    "preco": "24,90",
-    "url": "/#p-ceia-facil",
-    "descricao": "App para as festas de fim de ano: sorteio do amigo secreto sem papel (cada um vê quem tirou passando o celular), calculadora de quanto comprar de comida e bebida para a ceia e vaquinha que mostra quem paga quem.",
-    "selo": "Natal",
-    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-ceia-facil.jpg",
-    "link_pagamento": "",
-    "ativo": true
-  },
-  {
-    "id": "natal-em-familia",
-    "nome": "Natal em Família — Kit de Brincadeiras para Imprimir",
-    "preco": "19,90",
-    "url": "/#p-natal-em-familia",
-    "descricao": "22 páginas para imprimir e animar a ceia e o Réveillon: bingo de Natal, quiz, mímica, \"Você prefere?\", caça-palavras, jeitos novos de brincar de amigo secreto, etiquetas de presente, cartões de lugar e retrospectiva do ano.",
-    "selo": "Natal",
-    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-natal-em-familia.jpg",
-    "link_pagamento": "",
-    "ativo": true
-  },
-  {
-    "id": "cartoes-natal-zap",
-    "nome": "Cartões de Natal no Zap — Cartões com Nome, Foto e Mensagem para WhatsApp",
-    "preco": "14,90",
-    "url": "/#p-cartoes-natal-zap",
-    "descricao": "App para criar cartões de Natal e Ano Novo em 1 minuto: escolha o modelo, coloque o nome, a foto e a mensagem e envie direto no WhatsApp ou no Status. Também cria um cartão com o nome de cada pessoa da sua lista, para família, amigos e clientes.",
-    "selo": "Natal",
-    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-cartoes-natal-zap.jpg",
-    "link_pagamento": "",
-    "ativo": true
-  },
-  {
-    "id": "kit-boas-festas",
-    "nome": "Kit Boas Festas para Negócios — 30 Artes, 40 Mensagens e Calendário",
-    "preco": "27,00",
-    "url": "/#p-kit-boas-festas",
-    "descricao": "Kit para pequenos negócios: 30 artes de Natal e Ano Novo com a sua logo, 40 mensagens prontas de WhatsApp, calendário de postagens de dezembro e cartão de agradecimento para imprimir.",
-    "selo": "Fim de ano",
-    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-kit-boas-festas.jpg",
     "link_pagamento": "",
     "ativo": true
   },
@@ -209,17 +341,6 @@
     "ativo": true
   },
   {
-    "id": "planner-2027",
-    "nome": "Planner 2027 — Metas, Dinheiro e Hábitos",
-    "preco": "24,90",
-    "url": "/#p-planner-2027",
-    "descricao": "App para começar 2027 organizado: metas com passos e barra de progresso, controle de quanto entra e sai em cada mês, reserva de emergência, hábitos do mês e revisão mensal. Funciona sem internet e salva sozinho no aparelho.",
-    "selo": "Ano Novo",
-    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-planner-2027.jpg",
-    "link_pagamento": "",
-    "ativo": true
-  },
-  {
     "id": "volta-as-aulas-2027",
     "nome": "Volta às Aulas 2027 Sem Susto — Orçamento, Lista, Etiquetas e Rotina",
     "preco": "19,90",
@@ -227,28 +348,6 @@
     "descricao": "App para pais organizarem a volta às aulas: orçamento com quanto guardar por mês, lista de material com comparação de preços em 3 lojas, etiquetas escolares para imprimir e quadro de rotina.",
     "selo": "Novo",
     "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-volta-as-aulas-2027.jpg",
-    "link_pagamento": "",
-    "ativo": true
-  },
-  {
-    "id": "kit-confraternizacao",
-    "nome": "Kit Confraternização da Firma — App + PDF de 36 páginas",
-    "preco": "29,90",
-    "url": "/#p-kit-confraternizacao",
-    "descricao": "Tudo para a festa de fim de ano da equipe: app com cálculo da vaquinha, convite, Bingo da Firma e sorteio de brindes, mais um PDF de 36 páginas para imprimir com checklist, 15 dinâmicas, quiz, mímica, amigo secreto completo, plaquinhas para fotos, bandeirola, toppers e certificados.",
-    "selo": "Fim de ano",
-    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-kit-confraternizacao-v2.jpg",
-    "link_pagamento": "",
-    "ativo": true
-  },
-  {
-    "id": "10-macetes-bolso",
-    "nome": "10 Macetes para Ganhar e Economizar Dinheiro em 2027",
-    "preco": "9,90",
-    "url": "/#p-10-macetes-bolso",
-    "descricao": "Presentão de fim de ano: guia em PDF, direto ao ponto, com 10 macetes práticos para sobrar dinheiro todo mês, sair das dívidas, limpar o nome, fazer renda extra e começar a guardar. Sem promessa milagrosa: só o que funciona de verdade.",
-    "selo": "Presentão",
-    "imagem": "https://minha-loja-xvrw.onrender.com/capas/capa-10-macetes-bolso.jpg",
     "link_pagamento": "",
     "ativo": true
   },
