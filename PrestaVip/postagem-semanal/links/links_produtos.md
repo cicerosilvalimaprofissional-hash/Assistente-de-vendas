@@ -1,6 +1,6 @@
 # Links de postagem — PrestaVip
 
-Atualizado em 08/12/2026 · 34 produtos ativos
+Atualizado em 15/12/2026 · 34 produtos ativos
 
 ## Combo Festa da Firma — Convite Online + Kit Confraternização — R$ 59,90
 - **produto**: https://minha-loja-xvrw.onrender.com/?utm_source=postagem_semanal&utm_medium=social&utm_campaign=semanal&utm_content=combo-festa-da-firma#p-combo-festa-da-firma
